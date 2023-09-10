@@ -1,1 +1,1 @@
-**# ### # Welcome to the Frequently-Asked-Java-Programs wiki!**
+# Welcome to the Frequently-Asked-Java-Programs wiki
